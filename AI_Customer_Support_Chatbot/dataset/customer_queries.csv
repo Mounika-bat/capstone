@@ -1,0 +1,131 @@
+text,intent
+"Hi",greeting
+"Hello",greeting
+"Hey there",greeting
+"Good morning",greeting
+"Good evening",greeting
+"Hi, can you help me",greeting
+"Hello customer support",greeting
+"Is anyone available",greeting
+"Hey I need some assistance",greeting
+"How are you",greeting
+"Where is my order",order_status
+"Can I track my package",order_status
+"Tell me my order status",order_status
+"My order has not arrived",order_status
+"How do I track my delivery",order_status
+"I want to know where my parcel is",order_status
+"Is my package shipped",order_status
+"Check my order progress",order_status
+"Any update on my order",order_status
+"Track my purchase",order_status
+"I want to return my product",return
+"How can I return an item",return
+"What is your return policy",return
+"The product I received is damaged",return
+"Can I send this item back",return
+"I received the wrong product",return
+"How do I initiate a return",return
+"Can I exchange my item",return
+"I need to replace my product",return
+"Return the product I purchased",return
+"I want a refund",refund
+"When will I get my money back",refund
+"How can I request a refund",refund
+"My refund has not arrived",refund
+"Please refund my payment",refund
+"How long does a refund take",refund
+"I need my money returned",refund
+"Refund status please",refund
+"Why haven't I received my refund",refund
+"Can you process my refund",refund
+"I need help with payment",payment
+"My payment failed",payment
+"Payment was declined",payment
+"I was charged twice",payment
+"How can I pay for my order",payment
+"Which payment methods are accepted",payment
+"My transaction is unsuccessful",payment
+"I cannot complete checkout payment",payment
+"Payment issue with my order",payment
+"Is online payment safe",payment
+"When will my order be delivered",shipping
+"What are your shipping charges",shipping
+"Do you offer free shipping",shipping
+"My delivery is delayed",shipping
+"How many days does delivery take",shipping
+"Can I change my shipping address",shipping
+"Do you ship to my location",shipping
+"Where do you deliver",shipping
+"Can I get express delivery",shipping
+"Tell me about delivery options",shipping
+"Tell me about this product",product_info
+"What products do you sell",product_info
+"Do you have this item in stock",product_info
+"Can I know the product details",product_info
+"Is this product available",product_info
+"Tell me the features of the product",product_info
+"Do you have different sizes",product_info
+"Is this available in another color",product_info
+"I need product information",product_info
+"Can you recommend a product",product_info
+"I cannot log in",account_login
+"I forgot my password",account_login
+"How do I reset my password",account_login
+"My account is locked",account_login
+"I cannot access my account",account_login
+"Login is not working",account_login
+"I forgot my username",account_login
+"Help me sign in",account_login
+"I have trouble logging in",account_login
+"Unable to log into the website",account_login
+"I am unhappy with your service",complaint
+"I want to make a complaint",complaint
+"Your service is very poor",complaint
+"This experience was disappointing",complaint
+"I am frustrated with this issue",complaint
+"I had a bad experience",complaint
+"I am not satisfied with the product",complaint
+"This is unacceptable service",complaint
+"I have an issue with your company",complaint
+"I am very disappointed",complaint
+"Thank you",thanks
+"Thanks for your help",thanks
+"Thank you so much",thanks
+"That solved my problem",thanks
+"I appreciate your assistance",thanks
+"Thanks for the information",thanks
+"Great help",thanks
+"That was helpful",thanks
+"Thank you for responding",thanks
+"Thanks a lot",thanks
+"I want to cancel my order",cancel_order
+"Please cancel my purchase",cancel_order
+"Can I cancel an order",cancel_order
+"Cancel my recent order",cancel_order
+"I don't want the order anymore",cancel_order
+"How do I cancel my order",cancel_order
+"Stop my order from shipping",cancel_order
+"Please stop this purchase",cancel_order
+"Cancel the item I bought",cancel_order
+"Can you cancel my transaction",cancel_order
+"I want to talk to a human",human_agent
+"Connect me to customer support",human_agent
+"Can I speak with an agent",human_agent
+"I need a real person",human_agent
+"Transfer me to a representative",human_agent
+"Contact customer service",human_agent
+"Let me talk to someone",human_agent
+"I need human assistance",human_agent
+"Can a support agent help me",human_agent
+"Speak to your team please",human_agent
+"Thanks for your help",thanks
+"Thank you so much",thanks
+"Thanks a lot",thanks
+"That was helpful",thanks
+"I appreciate your help",thanks
+"Thank you for the support",thanks
+"Many thanks",thanks
+"You helped me a lot",thanks
+"That solved my problem",thanks
+"You're very helpful",thanks
